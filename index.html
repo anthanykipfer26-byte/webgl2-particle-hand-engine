@@ -17,12 +17,10 @@ button.gold{background:linear-gradient(135deg,#9b6a18,#dfb04a);color:#140e04}
 <canvas id="c"></canvas>
 <div id="hoverPill" style="position:fixed;pointer-events:none;z-index:12;display:none;transform:translate(-50%,-135%);padding:5px 11px;border-radius:999px;background:rgba(8,10,18,0.88);border:1px solid rgba(232,190,92,0.75);color:#f7e3a8;font:600 11px/1.2 monospace;letter-spacing:0.6px;box-shadow:0 4px 18px rgba(0,0,0,0.75);white-space:nowrap"></div>
 <div id="hud">
-  <div class="pill" style="pointer-events:auto">WEBGL2 235K-PARTICLE HAND &nbsp;|&nbsp; 15-BONE QUATERNION RIG</div>
+  <div class="pill" style="pointer-events:auto;color:#f3e7c8;letter-spacing:.06em;font-weight:600">WEBGL2 235K-PARTICLE HAND &nbsp;|&nbsp; 15-BONE QUATERNION RIG</div>
   <div class="pill" id="fps">-- FPS</div>
 </div>
-<div id="bar">
-  <button class="gold" onclick="if(window._replayHandOpen)window._replayHandOpen()">&#8634; REPLAY OPEN</button>
-</div>
+
 <script>
 window.onunhandledrejection=(e)=>{const f=document.getElementById('fps');if(f)f.textContent='REJ: '+(e.reason&&e.reason.message||e.reason);};
 window.onerror=(m,u,l)=>{const f=document.getElementById('fps');if(f)f.textContent='ERR L'+l+': '+m;};
